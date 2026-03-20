@@ -1,2 +1,3 @@
-# smart-recommendation-engine-u8ni
-AI-powered recommendation system for modern development workflows
+# Smart Recommendation Engine U8Ni
+
+A AI-powered recommendation system for modern development workflows.
